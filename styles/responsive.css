@@ -1,0 +1,49 @@
+@media (min-width: 1000px) {
+  body {
+    background-color: var(--blue-800);
+  }
+  main {
+    width: 100%;
+    min-height: 100vh;
+    max-width: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .signup-container {
+    background-color: var(--white);
+    padding: 2rem;
+
+    flex-direction: row-reverse;
+    border-radius: 15px;
+    max-width: 900px;
+    width: 90%;
+    gap: 2rem;
+  }
+  .content-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .success-message-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    max-width: 500px;
+    width: 80%;
+    min-height: auto;
+    padding: 4rem;
+  }
+  .success-message-card > .success-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-grow: 0;
+    gap: 20px;
+  }
+  h2 {
+    font-size: 60px;
+  }
+  .dismiss-btn{
+    margin-top: 20px;
+  }
+}

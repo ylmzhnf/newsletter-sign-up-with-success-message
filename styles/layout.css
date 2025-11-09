@@ -1,0 +1,59 @@
+/* === STRUCTURE & LAYOUT === */
+.signup-container {
+  display: flex;
+  flex-direction: column;
+
+}
+.content-panel {
+  padding: 2rem;
+}
+.image-panel {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+/* Success message layout */
+.success-message-card{
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 400px;
+  width: 90%;
+  margin: 2rem auto; 
+ padding:  1rem auto;
+  min-height: 100vh;
+}
+.success-message-card > .success-message {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  flex-grow: 1;
+}
+/* Utility classes */
+.display {
+  display: flex;
+}
+.hidden {
+  display: none;
+}
+.error-container{
+  display: flex;
+  justify-content: space-between;
+}
+.error-message{
+  display: none;
+  color: var(--red);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.error-message.show {
+  display: block !important;
+}
+
+#email.error-state{
+  border: 2px solid var(--red); 
+ background-color: hsla(4, 100%, 67%, 0.15);
+  color: var(--red);
+}

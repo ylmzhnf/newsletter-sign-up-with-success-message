@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap"
+    rel="stylesheet">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+</head>
+
+<body>
+
+  <main>
+
+    <section class="signup-container">
+      <div class="image-panel">
+        <picture>
+          <source media="(min-width:1000px)" srcset="./assets/images/illustration-sign-up-desktop.svg">
+          <img src="./assets/images/illustration-sign-up-mobile.svg" alt="Newsletter signup illustration">
+        </picture>
+      </div>
+      <div class="content-panel">
+        <h1>Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
+        <ul>
+          <li>Product discovery and building what matters</li>
+          <li>Measuring to ensure updates are a success</li>
+          <li>And much more!</li>
+        </ul>
+        <form id="signup-form" action="#" method="post" novalidate>
+          <div class="error-container">
+            <label for="email">Email address</label>
+            <span  class="error-message">Valid email required</span>
+          </div>
+          <input type="email" id="email" class="email" name="email" autocomplete="email" placeholder="email@company.com" required>
+
+          <button type="submit" class="submit-btn">Subscribe to monthly newsletter</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="success-message-card">
+      <div class="success-message">
+        <img class="icon" src="./assets/images/icon-success.svg" alt="icon">
+        <h2>Thanks for subscribing!</h2>
+        <p>A confirmation email has been sent to <span id="user-email" class="bold"></span>.
+          Please open it and click the button inside to confirm your subscription.</p>
+
+      </div>
+      <button type="button" class="dismiss-btn">Dismiss message</button>
+    </section>
+  </main>
+
+  <script src="index.js" charset="UTF-8"></script>
+</body>
+
+</html>
