@@ -44,9 +44,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [View Project on GitHub](https://your-solution-url.com)
-- Live Site URL: [View Live Site](https://your-live-site-url.com)
-
+- Solution URL: [View Project on GitHub](https://github.com/ylmzhnf/newsletter-sign-up-with-success-message)
+- Live Site URL: [View Live Site](https://ylmzhnf.github.io/newsletter-sign-up-with-success-message/)
 ## My process
 
 ### Built with
